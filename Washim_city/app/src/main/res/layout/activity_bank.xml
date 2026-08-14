@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".BankActivity">
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@drawable/image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/blue"
+            android:layout_marginTop="25sp"
+            android:layout_margin="25sp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:src="@drawable/bank1"
+                    android:scaleType="fitXY"
+                    android:layout_margin="20sp"
+                    android:layout_marginBottom="30sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:text="Banking services in Washim began to expand during
+                    the 20th century as trade, agriculture, and business activities increased
+                     in the region. Initially, only a few bank branches served the people of the district.
+                     After the nationalization of major banks in **1969**, banking facilities expanded rapidly,
+                      making financial services more accessible in both urban and rural areas.
+Today, Washim has branches of several public and private sector banks, including the
+**State Bank of India (SBI)**, **Bank of Maharashtra**, **Central Bank of India**,
+**Punjab National Bank (PNB)**, **Bank of Baroda**, and various cooperative banks.
+
+Banks in Washim provide services such as savings and current accounts
+, loans, digital banking, ATM facilities, insurance, and financial support for farmers,
+students, businesses, and self-help groups. They play an important role in the economic development of
+the district by promoting savings, investment, and financial inclusion.
+"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textAlignment="center"/>
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/abimg1"
+    tools:context=".Fragment.GalleryFragment">
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Project Gallery"
+            android:textAlignment="center"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:textColor="@color/gold"
+            android:padding="16dp"/>
+
+        <SearchView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/svHeritageSearch"
+            android:queryHint="Enter Your Heritage"
+            android:searchHintIcon="@color/black"
+            android:iconifiedByDefault="false"
+            android:layout_margin="8sp"
+            android:background="@drawabl"/>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="10dp">
+
+                <Button
+                    android:layout_width="90dp"
+                    android:layout_height="45dp"
+                    android:text="All"
+                    android:textColor="#fff"
+                    android:backgroundTint="#C89222"/>
+
+                <Button
+                    android:layout_width="120dp"
+                    android:layout_height="45dp"
+                    android:text="LivingRoom"
+                    android:layout_marginStart="8dp"
+                    android:backgroundTint="#C89222"/>
+
+                <Button
+                    android:layout_width="110dp"
+                    android:layout_height="45dp"
+                    android:text="Bedroom"
+                    android:layout_marginStart="8dp"
+                    android:backgroundTint="#C89222"/>
+
+                <Button
+                    android:layout_width="100dp"
+                    android:layout_height="45dp"
+                    android:text="Kitchen"
+                    android:layout_marginStart="8dp"
+                    android:backgroundTint="#C89222"/>
+
+            </LinearLayout>
+
+        </HorizontalScrollView>
+
+
+
+
+
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

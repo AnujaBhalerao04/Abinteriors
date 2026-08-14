@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".TemplesActivity">
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@drawable/image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/blue"
+            android:layout_marginTop="25sp"
+            android:layout_margin="25sp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:src="@drawable/temples1"
+                    android:scaleType="fitXY"
+                    android:layout_margin="20sp"
+                    android:layout_marginBottom="30sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:text="The **Balaji Temple** in Washim, Maharashtra,
+                     is dedicated to **Lord Venkateswara (Balaji)**,
+                     an incarnation of **Lord Vishnu**.
+                     It is one of the most important religious places
+                     in the district and attracts many devotees throughout the year.
+                     Washim, known in ancient times as **Vatsagulma**,
+             was an important city during the **Vakataka Dynasty
+              (3rd–5th century CE)**. The city's rich religious heritage
+              encouraged the establishment of many Hindu temples, including
+              the Balaji Temple.
+           The temple was built by local devotees as a place of
+                 worship inspired by the famous **Tirupati Balaji Temple**
+              in Andhra Pradesh. Although its exact date of construction
+             is not well documented, it has become a significant center of faith
+                       for the people of Washim and nearby areas.
+
+                     The temple is especially crowded during **Vaikuntha Ekadashi,
+                      Janmashtami, Ram Navami**, and other Hindu festivals.
+                      Devotees visit the temple to seek blessings for peace,
+                      prosperity, and success.
+                         Today, the Balaji Temple is an important symbol
+                          of the religious and cultural heritage of Washim.
+"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textAlignment="center"/>
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+</ScrollView>

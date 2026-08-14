@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@drawable/image"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ReynoldMemorialHospitalActivity">
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@drawable/image"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/blue"
+        android:layout_marginTop="25sp"
+        android:layout_margin="25sp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/hospital_img"
+            android:layout_margin="20sp"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="Reynolds Memorial Hospital
+                     and Affiliated clinics (RMH), Washim
+             a registered society and a charitable trust
+              under the Societies Registration Act 1860
+              (Registration No: MAH 391 Akola ( PTR No: F487 Akola)
+            Our thoughts are with all of those around the world who
+            have been affected by the COVID-19. World News
+             reports are grim and hundreds of people are affected
+              by the disease. As we adapt to this situation and prayerfully
+               plan our response for the coming months, it is an
+                encouragement for us that God is still over All and we can do our part
+                 to serve our brothers and sisters.
+                  We bring this message of hope that God is
+                   able and our sincere prayers are that we focus on Him.
+                    Even though the health scenario in the district is not
+                     conducive due to numerous factors.
+                      This calls us for strengthening for deeper access
+                       of proper nursing care in this area by encouraging
+                       sensitizing the rural poor about better health;
+                       so, we seek every prospect to provide ethical healthcare
+                       . We also offer medical services through community medical
+                        camps – along with the regular services we offer at hospital
+                         – to meet their necessary health needs at their doorstep.
+                          For more information on how you can partner with us during
+                          this time, please contact RMH at rmh@rmhindia.org."
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textAlignment="center"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>
+</ScrollView>

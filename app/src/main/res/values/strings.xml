@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">AB Interiors Design</string>
+    <string name="home_title">AB Interiors</string>
+    <string name="home_designing_spaces">Designing Spaces</string>
+    <string name="home_creating_memories">Creating Memories</string>
+    <string name="home_category">Category</string>
+    <string name="home_view_all">View All</string>
+    <string name="cat_living">Living</string>
+    <string name="cat_bedroom">Bedroom</string>
+    <string name="cat_kitchen">Kitchen</string>
+    <string name="cat_office">Modern Office</string>
+    <string name="cat_bathroom">Bathroom Interior</string>
+    <string name="cat_dining">Dining Room</string>
+    <string name="cat_kids">Kids Room</string>
+    <string name="cat_tv">TV Unit</string>
+    <string name="cat_ceiling">False Ceiling</string>
+    <string name="cat_pooja">Pooja Room</string>
+    <string name="home_featured">Featured Projects</string>
+    <string name="splash_name">AB INTERIORS</string>
+    <string name="splash_caption">DESIGN YOUR DREAM, LIVE YOUR STYLE</string>
+    <string name="profile_title">My Profile</string>
+    <string name="profile_user_name">User Name</string>
+    <string name="profile_user_email">user@example.com</string>
+    <string name="profile_edit">Edit Profile</string>
+    <string name="profile_notifications">Notifications</string>
+    <string name="profile_settings">Settings</string>
+    <string name="profile_logout">Logout</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

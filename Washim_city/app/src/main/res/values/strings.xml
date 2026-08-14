@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Washim_Cityy</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="Name">Name</string>
+    <string name="Mobile_No">Moblie No</string>
+    <string name="Email_Id">Email Id</string>
+    <string name="Password">Password</string>
+    <string name="Current_Address">Current Address</string>
+    <string name="washim_city">Washim City</string>
+    <string name="title_activity_my_location">MyLocationActivity</string>
+    <string name="heritage">Heritage</string>
+</resources>

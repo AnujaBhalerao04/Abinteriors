@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menuTypeNormal"
+        android:title="Noraml"
+        app:showAsAction="never"
+        android:iconTint="@color/black"/>
+    <item
+        android:id="@+id/menuTypeSatllite"
+        android:title="Satllite"
+        app:showAsAction="never"
+        android:iconTint="@color/black"/>
+
+    <item
+        android:id="@+id/menuTypeTerrian"
+        android:title="Terrian"
+        app:showAsAction="never"
+        android:iconTint="@color/black"/>
+
+    <item
+        android:id="@+id/menuTypeHybrid"
+        android:title="Hybrid"
+        app:showAsAction="never"
+        android:iconTint="@color/black"/>
+
+    <item
+        android:id="@+id/menuTypeNone"
+        android:title="None"
+        app:showAsAction="never"
+        android:iconTint="@color/black"/>
+
+</menu>

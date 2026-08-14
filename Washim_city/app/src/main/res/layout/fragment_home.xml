@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="utf-8"?>
+   <ScrollView
+
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="@drawable/image"
+    android:layout_height="match_parent"
+    tools:context=".Fragment.HomeFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+<com.denzcoskun.imageslider.ImageSlider
+    android:layout_width="match_parent"
+    android:layout_height="300dp"
+    android:id="@+id/isEducationImg"
+    app:iss_auto_cycle="true"
+    app:iss_delay="3000"
+    app:iss_period="3000"
+    app:iss_text_align="CENTER"
+    app:iss_text_color="#000000"
+    android:layout_marginTop="60dp"
+    android:layout_margin="20sp"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_gravity="center_horizontal"
+          android:orientation="horizontal">
+           <androidx.cardview.widget.CardView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+               app:cardBackgroundColor="@color/blue"
+            app:cardCornerRadius="8sp"
+            app:cardElevation="8sp"
+               android:layout_gravity="center_horizontal"
+            android:layout_margin="8dp"
+               android:layout_marginBottom="10dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/hospital"
+                    android:layout_gravity="center" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/tvHospital"
+                    android:text="Hospital"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+</androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center_horizontal"
+            app:cardBackgroundColor="@color/blue"
+            app:cardCornerRadius="8sp"
+            app:cardElevation="8sp"
+            android:layout_margin="8dp" >
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/polies"
+                    android:layout_gravity="center" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/tvPolice"
+                    android:text="Police"
+                    android:layout_gravity="center"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            app:cardBackgroundColor="@color/blue"
+            app:cardCornerRadius="8sp"
+            android:layout_gravity="center_horizontal"
+            app:cardElevation="8sp"
+            android:layout_margin="8dp" >
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/fire"
+                    android:layout_gravity="center" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/tvFire"
+                    android:text="Fire Station"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                app:cardBackgroundColor="@color/blue"
+                app:cardCornerRadius="8sp"
+                android:layout_gravity="center_horizontal"
+                app:cardElevation="8sp"
+                android:layout_margin="8dp" >
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+                    <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:src="@drawable/temple"
+                        android:layout_gravity="center" />
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/tvTemples"
+                        android:text="Temples"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:orientation="horizontal">
+            <androidx.cardview.widget.CardView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                app:cardBackgroundColor="@color/blue"
+                app:cardCornerRadius="8sp"
+                android:layout_gravity="center_horizontal"
+                app:cardElevation="8sp"
+                android:layout_margin="8dp" >
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+                    <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:src="@drawable/bus"
+                        android:layout_gravity="center" />
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/tvSation"
+                        android:layout_gravity="center"
+                        android:text="Bus Station"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                app:cardBackgroundColor="@color/blue"
+                app:cardCornerRadius="8sp"
+                android:layout_gravity="center_horizontal"
+                app:cardElevation="8sp"
+                android:layout_margin="8dp" >
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+                    <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:src="@drawable/school"
+                        android:layout_gravity="center" />
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/tvSchool"
+                        android:text="Schools"
+                        android:layout_gravity="center"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                app:cardBackgroundColor="@color/blue"
+                app:cardCornerRadius="8sp"
+                android:layout_gravity="center_horizontal"
+                app:cardElevation="8sp"
+                android:layout_margin="8dp" >
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+                    <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:src="@drawable/petrol"
+                        android:layout_gravity="center" />
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/tvPetrol"
+                        android:gravity="center"
+                        android:text="Pertrol pumps"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                app:cardBackgroundColor="@color/blue"
+                app:cardCornerRadius="8sp"
+                app:cardElevation="8sp"
+                android:layout_gravity="center_horizontal"
+                android:layout_margin="8dp" >
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+                    <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:src="@drawable/backicon"
+                        android:layout_gravity="center" />
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/tvBank"
+                        android:gravity="center"
+                        android:text="Bank"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            app:cardBackgroundColor="@color/blue"
+            app:cardCornerRadius="8sp"
+            app:cardElevation="8sp"
+            android:layout_margin="20sp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal">
+            <ImageView
+                android:layout_width="250dp"
+                android:layout_height="200dp"
+                android:src="@drawable/hospital_img"
+                android:layout_gravity="left"
+                android:layout_marginLeft="5dp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:id="@+id/tvHospitalHis"
+                android:text="Reynolds Memorial Hospital "
+                android:gravity="center"
+                android:textStyle="bold"
+                android:fontFamily="@font/aclonica"
+                android:layout_marginTop="10sp"
+                android:layout_marginLeft="5sp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            app:cardBackgroundColor="@color/blue"
+            app:cardCornerRadius="8sp"
+            app:cardElevation="8sp"
+            android:layout_margin="20sp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+            <ImageView
+                android:layout_width="250dp"
+                android:layout_height="200dp"
+                android:src="@drawable/bus_station"
+                android:layout_gravity="left"
+                android:layout_marginLeft="5dp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="Washim Bus Station "
+                android:gravity="center"
+                android:textStyle="bold"
+                android:id="@+id/tvBusHis"
+                android:fontFamily="@font/aclonica"
+                android:layout_marginTop="10sp"
+                android:layout_marginLeft="5sp"/>
+        </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            app:cardBackgroundColor="@color/blue"
+            app:cardCornerRadius="8sp"
+            app:cardElevation="8sp"
+            android:layout_margin="20sp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal">
+                <ImageView
+                    android:layout_width="250dp"
+                    android:layout_height="200dp"
+                    android:src="@drawable/polies_station"
+                    android:layout_gravity="left"
+                    android:layout_marginLeft="5dp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:id="@+id/tvPolicelHis"
+                    android:text="Police station washim city "
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/aclonica"
+                    android:layout_marginTop="10sp"
+                    android:layout_marginLeft="5sp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            app:cardBackgroundColor="@color/blue"
+            app:cardCornerRadius="8sp"
+            app:cardElevation="8sp"
+            android:layout_margin="20sp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal">
+                <ImageView
+                    android:layout_width="250dp"
+                    android:layout_height="200dp"
+                    android:src="@drawable/temples1"
+                    android:layout_gravity="left"
+                    android:layout_marginLeft="5dp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:id="@+id/tvTemplesHis"
+                    android:text="Balaji Temple"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/aclonica"
+                    android:layout_marginTop="10sp"
+                    android:layout_marginLeft="5sp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            app:cardBackgroundColor="@color/blue"
+            app:cardCornerRadius="8sp"
+            app:cardElevation="8sp"
+            android:layout_margin="20sp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal">
+                <ImageView
+                    android:layout_width="250dp"
+                    android:layout_height="200dp"
+                    android:src="@drawable/fire_station"
+                    android:layout_gravity="left"
+                    android:layout_marginLeft="5dp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:id="@+id/tvFireHis"
+                    android:text="Fire Station"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/aclonica"
+                    android:layout_marginTop="10sp"
+                    android:layout_marginLeft="5sp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            app:cardBackgroundColor="@color/blue"
+            app:cardCornerRadius="8sp"
+            app:cardElevation="8sp"
+            android:layout_margin="20sp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal">
+                <ImageView
+                    android:layout_width="250dp"
+                    android:layout_height="200dp"
+                    android:src="@drawable/schools2"
+                    android:layout_gravity="left"
+                    android:layout_marginLeft="5dp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:id="@+id/tvSchoolHis"
+                    android:text="School"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/aclonica"
+                    android:layout_marginTop="10sp"
+                    android:layout_marginLeft="5sp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            app:cardBackgroundColor="@color/blue"
+            app:cardCornerRadius="8sp"
+            app:cardElevation="8sp"
+            android:layout_margin="20sp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal">
+                <ImageView
+                    android:layout_width="250dp"
+                    android:layout_height="200dp"
+                    android:src="@drawable/bank1"
+                    android:layout_gravity="left"
+                    android:layout_marginLeft="5dp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:id="@+id/tvBankHis"
+                    android:text="Axis Bank Branch"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/aclonica"
+                    android:layout_marginTop="10sp"
+                    android:layout_marginLeft="5sp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            app:cardBackgroundColor="@color/blue"
+            app:cardCornerRadius="8sp"
+            app:cardElevation="8sp"
+            android:layout_margin="20sp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal">
+                <ImageView
+                    android:layout_width="250dp"
+                    android:layout_height="200dp"
+                    android:src="@drawable/pump"
+                    android:layout_gravity="left"
+                    android:layout_marginLeft="5dp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:id="@+id/tvPumpHis"
+                    android:text="Pertol pump"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/aclonica"
+                    android:layout_marginTop="10sp"
+                    android:layout_marginLeft="5sp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+</ScrollView>

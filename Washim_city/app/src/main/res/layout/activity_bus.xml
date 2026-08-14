@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".BusActivity">
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@drawable/image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/blue"
+            android:layout_marginTop="25sp"
+            android:layout_margin="25sp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:src="@drawable/bus_station"
+                    android:layout_margin="20sp"
+                    android:layout_marginBottom="30sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:text="History of Washim Bus Stand
+The Washim Bus Stand** is the main Maharashtra State Road Transport Corporation
+ (**MSRTC**) bus station in Washim city, Maharashtra.
+  It was established to improve public transportation and
+  connect Washim with nearby towns and districts.
+  As the district developed, the bus stand became an important
+  transport hub for passengers traveling for education, business,
+  healthcare, and tourism.
+
+Over the years, the bus stand has been expanded and renovated to
+ handle increasing passenger traffic.
+ Today, it provides regular MSRTC bus services to
+ cities such as **Akola, Yavatmal, Hingoli, Nanded, Amravati,
+ Nagpur, Pune, Mumbai, Aurangabad (Chhatrapati Sambhajinagar),** and
+ many other destinations.
+
+The bus stand plays a significant role in
+ the economic and social development of Washim by providing
+ affordable and reliable transportation for residents and visitors.
+
+If you meant the **history of the old bus stand building**,
+ its construction date, or another specific bus stand in Washim district,
+ let me know and I can provide more detailed information.
+"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textAlignment="center"/>
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+</LinearLayout>
+ </ScrollView>

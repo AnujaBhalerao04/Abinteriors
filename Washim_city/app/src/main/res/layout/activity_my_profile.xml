@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_gravity="center"
+    android:background="@drawable/image"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".My_profile_Activity"
+    >
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:scaleType="centerCrop"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/myprofile"
+            android:id="@+id/ivEditProfilePhoto"
+            android:layout_gravity="center_horizontal"
+            app:shapeAppearance="@style/ShapeAppearance.Material3.Corner.Full"
+            app:strokeColor="@color/black"
+            app:strokeWidth="2dp"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        app:cardBackgroundColor="#1799FA"
+        app:cardCornerRadius="16dp"
+        android:gravity="center"
+        android:layout_marginTop="18sp"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvProfileText"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:fontFamily="@font/aclonica"
+                android:gravity="center"
+                android:inputType="textPersonName"
+                android:text="My Profile "
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                />
+
+            <EditText
+                android:id="@+id/etProfileName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="8sp"
+                android:drawableLeft="@drawable/person_name"
+                android:drawablePadding="8sp"
+                android:hint="Username"
+                android:inputType="text"
+                android:padding="12dp"
+                android:textColorHint="@color/black"
+                android:textSize="16dp"
+                android:textStyle="bold" />
+
+
+
+            <EditText
+                android:id="@+id/etProfilePassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="8sp"
+                android:drawableLeft="@drawable/password_activity"
+                android:drawablePadding="8sp"
+                android:hint="@string/Password"
+                android:inputType="textPassword"
+                android:padding="12dp"
+                android:textColorHint="@color/black"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+
+
+            <Button
+                android:id="@+id/btnProfileButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="8sp"
+                android:fontFamily="sans-serif-black"
+                android:text="Submit"
+                android:textColor="@color/white"
+                android:textSize="17dp"
+                android:layout_marginTop="14sp"
+                android:gravity="center"/>
+            <TextView
+                android:id="@+id/tvEditProfile"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:fontFamily="@font/aclonica"
+                android:gravity="center"
+                android:inputType="textPersonName"
+                android:text="Edit My Profile"
+                android:textColor="@color/black"
+                android:textSize="16sp"
+                android:textStyle="normal"
+                />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+    </LinearLayout>
+</ScrollView>

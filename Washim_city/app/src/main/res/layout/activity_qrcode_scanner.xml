@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@drawable/image"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center"
+    android:gravity="center"
+    tools:context=".QRCodeScannerActivity">
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Scan Me"
+        android:id="@+id/acbtnQrButton"
+        android:textStyle="bold"
+        android:layout_margin="20dp"
+        android:textSize="20sp"
+        android:fontFamily="@font/aclonica"
+        android:textColor="@color/black"
+        android:background="@color/blue"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/tvQrTextView"
+        android:fontFamily="@font/abhaya_libre_semibold"
+        android:text=""
+        android:textAlignment="center"
+        android:layout_margin="10dp"
+        android:layout_gravity="center"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+        />
+
+
+
+</LinearLayout>

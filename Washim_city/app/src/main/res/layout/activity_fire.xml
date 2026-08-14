@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".FireActivity">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@drawable/image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/blue"
+            android:layout_marginTop="25sp"
+            android:layout_margin="25sp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:src="@drawable/fire_station"
+                    android:scaleType="fitXY"
+                    android:layout_margin="20sp"
+                    android:layout_marginBottom="30sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:text=" History of the Fire Station, Washim
+
+The **Washim Fire Station** was established to provide quick and efficient fire protection and emergency rescue services to the people of Washim city and nearby villages. As Washim developed and its population increased, the need for an organized fire service became essential to protect lives, property, and public infrastructure.
+
+The fire station operates under the **Maharashtra Fire Services** and works with the local municipal authorities. Its firefighters are trained to respond not only to fire emergencies but also to road accidents, building collapses, floods, and other rescue operations.
+
+Over the years, the Washim Fire Station has been equipped with fire engines, water tankers, rescue tools, and safety equipment to improve emergency response. It also conducts fire safety awareness programs in schools, colleges, offices, and public places to educate people about fire prevention and emergency preparedness.
+
+Today, the Washim Fire Station plays an important role in ensuring the safety and well-being of the citizens of Washim district through its dedicated emergency services.
+"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textAlignment="center"/>
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+
+</ScrollView>

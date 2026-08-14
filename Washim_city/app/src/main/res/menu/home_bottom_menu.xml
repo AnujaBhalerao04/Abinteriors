@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:icon="@drawable/home_icon"
+        android:id="@+id/bottamMenuHomeHome"
+        android:title="Home"
+        app:showAsAction="always"
+        />
+
+    <item
+        android:icon="@drawable/heritage_icon"
+        android:id="@+id/bottamMenuHomeHegitage"
+        app:showAsAction="always"
+        android:title="Hegitage"
+        />
+
+    <item
+        android:icon="@drawable/search_icon"
+        android:id="@+id/bottamMenuHomeSerach"
+        android:title="Location"
+        app:showAsAction="always"
+        />
+
+    <item
+        android:icon="@drawable/news_icon"
+        android:id="@+id/bottamMenuHomeNews"
+        android:title="News"
+        app:showAsAction="always"
+        />
+    <item
+        android:icon="@drawable/services_icon"
+        android:id="@+id/bottamMenuHomeServices"
+        android:title="Services"
+        app:showAsAction="always"
+        />
+</menu>

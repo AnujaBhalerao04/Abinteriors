@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PoliesActivity">
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@drawable/image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/blue"
+            android:layout_marginTop="25sp"
+            android:layout_margin="25sp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:src="@drawable/polies_station"
+                    android:layout_margin="20sp"
+                    android:layout_marginBottom="30sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:text="The **Washim Police Station** is one of
+                     the oldest police establishments in the Washim district of
+                      Maharashtra. Its history is closely connected with the
+                       development of law enforcement in the region.
+                  During the **British colonial period**,
+                  police stations were established to maintain
+                  law and order, prevent crime, and protect public
+                  property. Washim, an important town in the Berar region,
+                   became a center for administrative and policing activities.
+                 After **India's independence in 1947**,
+                        police system continued under the Government
+             of Maharashtra. When **Washim district was officially formed on 1 July 1998** (after being separated from Akola district), the role of the Washim Police Station expanded as it became one of the key police stations in the newly created district.
+
+              Today, the Washim Police Station functions under the
+              **Maharashtra Police** and the **Washim District Police**
+              administration. Its main responsibilities include:
+
+* Maintaining law and order
+* Preventing and investigating crimes
+* Managing traffic and public safety
+* Assisting citizens and handling emergencies
+* Supporting community policing initiatives
+
+The police station has modernized over
+time by adopting digital record-keeping,
+ CCTV surveillance support, emergency response systems,
+  and citizen-friendly services.
+
+If you need the **exact year the Washim
+ Police Station building was established**,
+ that information is not widely available in public
+ sources and may be available from the **Washim District Police Office**
+  or local government records.
+
+"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textAlignment="center"/>
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+</ScrollView>
